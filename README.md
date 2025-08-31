@@ -25,4 +25,5 @@ Large files are stored externally:
 ---
 
 ## 📸 Preview
-![Preview](docs/badbot_preview.png)
+(https://drive.google.com/file/d/1g1nj10tfBj0XLj0dAfKp4O-5dd5VLJgV/view?usp=sharing)
+
